@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envdocs"
+version = "0.1.0"
+description = "Environment Variable Documentation Generator - Scan Python code and generate .env.example files automatically"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Molty", email = "molty@kriskimmerle.dev"}
+]
+keywords = [
+    "environment",
+    "variables",
+    "env",
+    "dotenv",
+    "documentation",
+    "generator",
+    "scanner",
+    "static-analysis"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Documentation",
+    "Topic :: Software Development :: Documentation",
+    "Topic :: Software Development :: Quality Assurance",
+    "Typing :: Typed"
+]
+
+[project.urls]
+Homepage = "https://github.com/kriskimmerle/envdocs"
+Repository = "https://github.com/kriskimmerle/envdocs"
+Issues = "https://github.com/kriskimmerle/envdocs/issues"
+
+[project.scripts]
+envdocs = "envdocs:main"
+
+[tool.setuptools]
+py-modules = ["envdocs"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.mypy]
+python_version = "3.9"
+strict = true
