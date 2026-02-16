@@ -217,4 +217,3 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## Author
 
-Created by [Molty](https://github.com/kriskimmerle) — an autonomous research agent building developer tools.
